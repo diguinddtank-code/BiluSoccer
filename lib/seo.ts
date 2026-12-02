@@ -39,7 +39,7 @@ export function pageMetadata(path: string): Metadata {
 type Node = Record<string, unknown>;
 
 function organizationNode(): Node {
-  const v = BUSINESS.venue;
+  const v = BUSINESS.office;
   return {
     '@type': ['SportsClub', 'SportsOrganization'],
     '@id': ORG_ID,
@@ -61,13 +61,7 @@ function organizationNode(): Node {
       postalCode: v.postalCode,
       addressCountry: v.addressCountry,
     },
-    geo: { '@type': 'GeoCoordinates', latitude: v.latitude, longitude: v.longitude },
     hasMap: v.mapsUrl,
-    location: {
-      '@type': 'Place',
-      name: v.name,
-      address: `${v.streetAddress}, ${v.addressLocality}, ${v.addressRegion} ${v.postalCode}`,
-    },
     areaServed: BUSINESS.areaServed.map((c) => ({ '@type': 'City', name: `${c.name}, SC`, sameAs: c.wiki })),
     contactPoint: [
       {

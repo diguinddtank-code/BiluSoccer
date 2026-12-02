@@ -63,7 +63,7 @@ export default async function OpengraphImage() {
           </div>
 
           <div style={{ display: 'flex', marginTop: 34, fontSize: 28, color: 'rgba(255,255,255,.82)' }}>
-            Youth soccer U4–U18 · Ladson · Summerville · Charleston, SC
+            Youth soccer U4–U18 · Summerville · Charleston, SC
           </div>
 
           <div style={{ display: 'flex', alignItems: 'center', marginTop: 40, gap: 18 }}>

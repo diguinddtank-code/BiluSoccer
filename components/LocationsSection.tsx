@@ -2,7 +2,7 @@
 
 import { motion } from 'motion/react';
 import { MapPin, Navigation } from 'lucide-react';
-import { BUSINESS, fullAddress } from '@/lib/site';
+import { BUSINESS } from '@/lib/site';
 
 export default function LocationsSection() {
   return (
@@ -29,10 +29,10 @@ export default function LocationsSection() {
         >
           <div className="inline-flex items-center gap-2 px-4 py-2 bg-bisa-gold/10 text-bisa-gold rounded-full font-bold text-xs uppercase tracking-widest mb-4 border border-bisa-gold/20">
             <MapPin className="w-4 h-4" />
-            Official Training Ground
+            Visit Us
           </div>
           <h2 className="text-4xl md:text-5xl font-black text-bisa-white uppercase tracking-tighter">
-            Our Home
+            Our Office
           </h2>
           <div className="w-24 h-1 bg-bisa-gold mx-auto mt-6 shadow-[0_0_15px_rgba(245,166,35,0.5)]" />
         </motion.div>
@@ -54,14 +54,17 @@ export default function LocationsSection() {
 
           <div className="text-center md:text-left flex-1">
             <h3 className="text-3xl md:text-4xl font-black text-bisa-white uppercase tracking-tighter mb-3 relative z-10 drop-shadow-md">
-              {BUSINESS.venue.name}
+              {BUSINESS.office.streetAddress}
             </h3>
-            <p className="text-bisa-white/70 font-medium text-lg md:text-xl mb-8 relative z-10 max-w-lg">
-              {fullAddress}
+            <p className="text-bisa-white/70 font-medium text-lg md:text-xl mb-2 relative z-10 max-w-lg">
+              {`${BUSINESS.office.addressLocality}, ${BUSINESS.office.addressRegion} ${BUSINESS.office.postalCode}`}
             </p>
-            
-            <a 
-              href={BUSINESS.venue.mapsUrl} 
+            <p className="text-bisa-white/50 font-medium text-sm mb-8 relative z-10 max-w-lg">
+              Training locations are shared with families after registration.
+            </p>
+
+            <a
+              href={BUSINESS.office.mapsUrl}
               target="_blank" 
               rel="noopener noreferrer"
               className="inline-flex justify-center items-center gap-2 bg-bisa-gold hover:bg-yellow-400 text-bisa-navy-dark px-8 py-4 rounded-xl font-black uppercase tracking-widest transition-all hover:-translate-y-1 hover:shadow-[0_10px_20px_rgba(235,171,4,0.4)] relative z-10 w-full md:w-auto min-h-[56px]"

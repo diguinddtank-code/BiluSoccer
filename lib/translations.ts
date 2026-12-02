@@ -185,14 +185,14 @@ export const translations: Translations = {
     'coach.form.success.desc': 'Thanks for submitting your details. We will review and get back to you shortly.',
 
     // Summer Camps Page
-    'sc.hero.badge': 'JUNE & JULY · SANGAREE MIDDLE SCHOOL',
+    'sc.hero.badge': 'JUNE & JULY · METRO CHARLESTON',
     'sc.hero.title1': 'BISA',
     'sc.hero.title2': 'SUMMER CAMPS',
     'sc.hero.subtitle': 'Two trainings per week. An intramural tournament. A summer your child will never forget.',
     'sc.hero.btn1': 'SECURE YOUR SPOT \u2192',
     'sc.hero.btn2': 'SEE PROGRAM DETAILS',
     
-    'sc.ticker.1': 'Sangaree Middle School',
+    'sc.ticker.1': 'Metro Charleston',
     'sc.ticker.2': 'June & July',
     'sc.ticker.3': '2x Per Week',
     'sc.ticker.4': 'Intramural Tournament',
@@ -203,7 +203,7 @@ export const translations: Translations = {
     'sc.overview.title': 'PROGRAM OVERVIEW',
     'sc.ov.1.title': 'June & July',
     'sc.ov.1.desc': 'Two full months of elite soccer development',
-    'sc.ov.2.title': 'Sangaree Middle School',
+    'sc.ov.2.title': 'Metro Charleston',
     'sc.ov.2.desc': 'Convenient, safe, and familiar location',
     'sc.ov.3.title': '2x Per Week',
     'sc.ov.3.desc': 'Consistent training rhythm that builds real skills',
@@ -248,7 +248,7 @@ export const translations: Translations = {
     'sc.faq.1.q': 'Who can participate?',
     'sc.faq.1.a': 'The camp is open to players of all skill levels. If your child loves soccer, they belong here.',
     'sc.faq.2.q': 'Where exactly is the camp?',
-    'sc.faq.2.a': 'Sangaree Middle School. Address and parking details are sent after registration.',
+    'sc.faq.2.a': 'In the Metro Charleston area. The exact location, address and parking details are sent after registration.',
     'sc.faq.3.q': 'How often are the sessions?',
     'sc.faq.3.a': 'Twice per week throughout June and July.',
     'sc.faq.4.q': 'What is the Intramural Tournament?',
@@ -260,7 +260,7 @@ export const translations: Translations = {
 
     'sc.cta.badge': 'Don\'t wait',
     'sc.cta.title': 'DON\'T LET YOUR CHILD MISS THIS SUMMER',
-    'sc.cta.subtitle': 'Limited spots available. June & July at Sangaree Middle School.',
+    'sc.cta.subtitle': 'Limited spots available. June & July in Metro Charleston.',
     'sc.cta.btn': 'REGISTER NOW \u2192',
     'sc.cta.micro': 'Quick sign-up via PlayMetrics · Secure & easy',
 
@@ -535,14 +535,14 @@ export const translations: Translations = {
     'coach.form.success.desc': 'Obrigado por enviar seus detalhes. Analisaremos e entraremos em contato em breve.',
 
     // Summer Camps Page
-    'sc.hero.badge': 'JUNHO E JULHO · SANGAREE MIDDLE SCHOOL',
+    'sc.hero.badge': 'JUNHO E JULHO · METRO CHARLESTON',
     'sc.hero.title1': 'BISA',
     'sc.hero.title2': 'SUMMER CAMPS',
     'sc.hero.subtitle': 'Dois treinos por semana. Um torneio interno. Um verão que seu filho nunca esquecerá.',
     'sc.hero.btn1': 'GARANTA SUA VAGA \u2192',
     'sc.hero.btn2': 'VER DETALHES DO PROGRAMA',
     
-    'sc.ticker.1': 'Sangaree Middle School',
+    'sc.ticker.1': 'Metro Charleston',
     'sc.ticker.2': 'Junho e Julho',
     'sc.ticker.3': '2x Por Semana',
     'sc.ticker.4': 'Torneio Interno',
@@ -553,7 +553,7 @@ export const translations: Translations = {
     'sc.overview.title': 'VISÃO DO PROGRAMA',
     'sc.ov.1.title': 'Junho e Julho',
     'sc.ov.1.desc': 'Dois meses inteiros de desenvolvimento de futebol de elite',
-    'sc.ov.2.title': 'Sangaree Middle School',
+    'sc.ov.2.title': 'Metro Charleston',
     'sc.ov.2.desc': 'Localização conveniente, segura e familiar',
     'sc.ov.3.title': '2x Por Semana',
     'sc.ov.3.desc': 'Ritmo de treinamento consistente que constrói habilidades reais',
@@ -598,7 +598,7 @@ export const translations: Translations = {
     'sc.faq.1.q': 'Quem pode participar?',
     'sc.faq.1.a': 'O acampamento é aberto a jogadores de todos os níveis de habilidade. Se seu filho ama futebol, o lugar dele é aqui.',
     'sc.faq.2.q': 'Onde exatamente é o acampamento?',
-    'sc.faq.2.a': 'Sangaree Middle School. O endereço e detalhes do estacionamento serão enviados após a inscrição.',
+    'sc.faq.2.a': 'Na região de Metro Charleston. O local exato, o endereço e os detalhes do estacionamento são enviados após a inscrição.',
     'sc.faq.3.q': 'Com que frequência são os treinos?',
     'sc.faq.3.a': 'Duas vezes por semana durante junho e julho.',
     'sc.faq.4.q': 'O que é o Torneio Interno?',
@@ -610,7 +610,7 @@ export const translations: Translations = {
 
     'sc.cta.badge': 'Não espere',
     'sc.cta.title': 'NÃO DEIXE SEU FILHO PERDER ESTE VERÃO',
-    'sc.cta.subtitle': 'Vagas limitadas. Junho e Julho no Sangaree Middle School.',
+    'sc.cta.subtitle': 'Vagas limitadas. Junho e Julho em Metro Charleston.',
     'sc.cta.btn': 'REGISTRE-SE AGORA \u2192',
     'sc.cta.micro': 'Inscrição rápida pelo PlayMetrics · Seguro e fácil',
 
@@ -885,14 +885,14 @@ export const translations: Translations = {
     'coach.form.success.desc': 'Gracias por enviar sus detalles. Revisaremos y nos pondremos en contacto a la brevedad.',
 
     // Summer Camps Page
-    'sc.hero.badge': 'JUNIO Y JULIO · SANGAREE MIDDLE SCHOOL',
+    'sc.hero.badge': 'JUNIO Y JULIO · METRO CHARLESTON',
     'sc.hero.title1': 'BISA',
     'sc.hero.title2': 'SUMMER CAMPS',
     'sc.hero.subtitle': 'Dos entrenamientos por semana. Un torneo interno. Un verano que tu hijo nunca olvidará.',
     'sc.hero.btn1': 'ASEGURA TU LUGAR \u2192',
     'sc.hero.btn2': 'VER DETALLES DEL PROGRAMA',
     
-    'sc.ticker.1': 'Sangaree Middle School',
+    'sc.ticker.1': 'Metro Charleston',
     'sc.ticker.2': 'Junio y Julio',
     'sc.ticker.3': '2x Por Semana',
     'sc.ticker.4': 'Torneo Interno',
@@ -903,7 +903,7 @@ export const translations: Translations = {
     'sc.overview.title': 'RESUMEN DEL PROGRAMA',
     'sc.ov.1.title': 'Junio y Julio',
     'sc.ov.1.desc': 'Dos meses completos de desarrollo de fútbol de élite',
-    'sc.ov.2.title': 'Sangaree Middle School',
+    'sc.ov.2.title': 'Metro Charleston',
     'sc.ov.2.desc': 'Ubicación conveniente, segura y familiar',
     'sc.ov.3.title': '2x Por Semana',
     'sc.ov.3.desc': 'Ritmo de entrenamiento constante que construye habilidades reales',
@@ -948,7 +948,7 @@ export const translations: Translations = {
     'sc.faq.1.q': '¿Quién puede participar?',
     'sc.faq.1.a': 'El campamento está abierto a jugadores de todos los niveles de habilidad. Si a tu hijo le encanta el fútbol, su lugar está aquí.',
     'sc.faq.2.q': '¿Dónde es exactamente el campamento?',
-    'sc.faq.2.a': 'Sangaree Middle School. La dirección y los detalles de estacionamiento se envían después del registro.',
+    'sc.faq.2.a': 'En el área de Metro Charleston. El lugar exacto, la dirección y los detalles de estacionamiento se envían después del registro.',
     'sc.faq.3.q': '¿Con qué frecuencia son las sesiones?',
     'sc.faq.3.a': 'Dos veces por semana durante junio y julio.',
     'sc.faq.4.q': '¿Qué es el Torneo Interno?',
@@ -960,7 +960,7 @@ export const translations: Translations = {
 
     'sc.cta.badge': 'No esperes',
     'sc.cta.title': 'NO DEJES QUE TU HIJO SE PIERDA ESTE VERANO',
-    'sc.cta.subtitle': 'Cupos limitados. Junio y Julio en Sangaree Middle School.',
+    'sc.cta.subtitle': 'Cupos limitados. Junio y Julio en Metro Charleston.',
     'sc.cta.btn': 'REGÍSTRATE AHORA \u2192',
     'sc.cta.micro': 'Inscripción rápida a través de PlayMetrics · Seguro y fácil',
 

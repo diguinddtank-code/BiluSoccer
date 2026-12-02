@@ -172,9 +172,6 @@ export default function GirlsFutsalPage() {
   const { language } = useLanguage();
   const c = GF_COPY[language] ?? GF_COPY.en;
   const root = useRef<HTMLElement>(null);
-  // Google's keyless embed endpoint (the ?output=embed form redirects here).
-  const map = `https://www.google.com/maps/embed?origin=mfe&pb=!1m3!2m1!1s${encodeURIComponent(GF.mapQuery).replace(/%20/g, '+')}!6i15`;
-  const mapLink = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(GF.mapQuery)}`;
 
   useEffect(() => {
     gsap.registerPlugin(ScrollTrigger);
@@ -422,10 +419,10 @@ export default function GirlsFutsalPage() {
               </div>
               <div data-when-item className="border-t-2 border-dashed pt-5" style={{ borderColor: 'rgba(29,42,92,.2)' }}>
                 <p className="text-[12px] font-extrabold uppercase tracking-[0.2em] text-[#1D2A5C]/80">{c.whereLabel}</p>
-                <p className={`${head} mt-1 text-[34px]`}>{GF.venue}</p>
-                <p className="mt-1 text-[16px] font-semibold text-[#1D2A5C]/85">{GF.address}</p>
-                <a href={mapLink} target="_blank" rel="noopener noreferrer" className="mt-3 inline-flex items-center gap-2 text-[14px] font-extrabold uppercase tracking-wider underline-offset-4 hover:underline" style={{ color: BLUE }}>
-                  {c.openMap} ↗
+                <p className={`${head} mt-1 text-[34px]`}>{GF.area}</p>
+                <p className="mt-1 text-[16px] font-semibold text-[#1D2A5C]/85">{c.whereNote}</p>
+                <a href={GF.sms} className="mt-3 inline-flex items-center gap-2 text-[14px] font-extrabold uppercase tracking-wider underline-offset-4 hover:underline" style={{ color: BLUE }}>
+                  {c.getAddress} ↗
                 </a>
               </div>
             </div>
@@ -433,17 +430,16 @@ export default function GirlsFutsalPage() {
           <div data-map className="relative">
             <div className="rotate-[2deg] rounded-md bg-white p-3 shadow-[0_24px_40px_-16px_rgba(29,42,92,.45)]">
               <div className="relative aspect-[4/3] w-full overflow-hidden rounded-sm">
-                {/* Shown until (or if) the Google map loads on top of it */}
-                <a href={mapLink} target="_blank" rel="noopener noreferrer" className="absolute inset-0 flex flex-col items-center justify-center gap-2 text-center" style={{ background: `linear-gradient(#e9eef8 1px, transparent 1px) 0 0 / 28px 28px, linear-gradient(90deg, #e9eef8 1px, transparent 1px) 0 0 / 28px 28px, #f7f9fd` }}>
+                {/* No public map: the court address is sent to families who save a spot. */}
+                <a href={GF.sms} className="absolute inset-0 flex flex-col items-center justify-center gap-2 text-center" style={{ background: `linear-gradient(#e9eef8 1px, transparent 1px) 0 0 / 28px 28px, linear-gradient(90deg, #e9eef8 1px, transparent 1px) 0 0 / 28px 28px, #f7f9fd` }}>
                   <svg width="40" height="52" viewBox="0 0 40 52" aria-hidden>
                     <path d="M20 0C9 0 0 9 0 20c0 15 20 32 20 32s20-17 20-32C40 9 31 0 20 0z" fill={PINK} />
                     <circle cx="20" cy="20" r="7" fill="#fff" />
                   </svg>
-                  <span className={`${head} text-[26px]`} style={{ color: NAVY }}>{GF.venue}</span>
-                  <span className="text-[14px] font-semibold text-[#1D2A5C]/85">{GF.address}</span>
-                  <span className="mt-1 text-[13px] font-extrabold uppercase tracking-wider" style={{ color: BLUE }}>{c.openMap} ↗</span>
+                  <span className={`${head} text-[26px]`} style={{ color: NAVY }}>{GF.area}</span>
+                  <span className="max-w-[80%] text-[14px] font-semibold text-[#1D2A5C]/85">{c.whereNote}</span>
+                  <span className="mt-1 text-[13px] font-extrabold uppercase tracking-wider" style={{ color: BLUE }}>{c.getAddress} ↗</span>
                 </a>
-                <iframe title={`${GF.venue}, ${GF.address}`} src={map} loading="lazy" referrerPolicy="no-referrer-when-downgrade" className="absolute inset-0 h-full w-full border-0" />
               </div>
             </div>
             <Tape color={PINK} className="-top-3 left-10" rotate={-6} />

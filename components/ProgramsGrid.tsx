@@ -19,7 +19,7 @@ const PROGRAMS = [
   { title: 'Junior Academy', age: 'U8–U12', from: 8, to: 12, desc: 'Accelerated development: technical mastery and game intelligence.', href: '/programs/junior-academy' },
   { title: 'Elite', age: 'U15–U18', from: 15, to: 18, desc: 'Top-tier development with college and pro exposure.', href: '/programs/elite' },
   { title: 'Futsal', age: 'All ages', from: 4, to: 18, desc: 'Small court, big skills: technique and decision making.', href: '/programs/futsal' },
-  { title: 'Summer Camps', age: 'Seasonal', from: 4, to: 18, desc: 'A full summer of soccer and fun at Sangaree Middle School.', href: '/programs/summer-camps', soft: true },
+  { title: 'Summer Camps', age: 'Seasonal', from: 4, to: 18, desc: 'A full summer of soccer and fun in June & July.', href: '/programs/summer-camps', soft: true },
   { title: 'Girls Futsal', age: 'New · Fridays', from: 4, to: 18, desc: 'Fútbol de las Niñas: no experience needed, first session free.', href: '/programs/girls-futsal', soft: true, isNew: true },
 ];
 

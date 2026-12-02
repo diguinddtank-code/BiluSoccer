@@ -6,9 +6,8 @@ export const GF = {
   phone: '854-216-2168',
   tel: 'tel:+18542162168',
   sms: 'sms:+18542162168',
-  address: '1050 Discovery Dr., Ladson, SC',
-  venue: 'Sangaree Middle School',
-  mapQuery: 'Sangaree Middle School, 1050 Discovery Dr, Ladson, SC',
+  // The court location is not published: families get it when they save a spot.
+  area: 'Metro Charleston, SC',
   start: '2026-12-04',
 };
 
@@ -37,7 +36,8 @@ type Copy = {
   startLabel: string;
   start: string;
   whereLabel: string;
-  openMap: string;
+  whereNote: string;
+  getAddress: string;
   finalBadge: string;
   finalTitle: string;
   finalText: string;
@@ -52,7 +52,7 @@ export const GF_COPY: Record<'en' | 'pt' | 'es', Copy> = {
     title1: 'Girls',
     title2: 'Futsal',
     alt: 'Fútbol de las Niñas',
-    lead: 'A fast, fun indoor game on a small court, made for girls. Every Friday night in Ladson. Your first session is on us.',
+    lead: 'A fast, fun indoor game on a small court, made for girls. Every Friday night. Your first session is on us.',
     ctaFree: 'First session free',
     ctaSchedule: 'See when & where',
     heroStickers: ['No experience needed', 'Let’s play!', 'New friends'],
@@ -77,20 +77,21 @@ export const GF_COPY: Record<'en' | 'pt' | 'es', Copy> = {
     startLabel: 'Starts',
     start: 'December 4, 2026',
     whereLabel: 'Where',
-    openMap: 'Open in Maps',
+    whereNote: 'We send the exact address when you save her spot.',
+    getAddress: 'Text us for the address',
     finalBadge: 'Let’s play!',
     finalTitle: 'First session free',
     finalText: 'Call or text to save her spot. No experience needed, just bring sneakers and a smile.',
     call: 'Call',
     text: 'Text',
-    finalNote: 'Fridays · 6:30–7:30 PM · Sangaree Middle School, Ladson',
+    finalNote: 'Fridays · 6:30–7:30 PM · Metro Charleston, SC',
   },
   pt: {
     badge: 'Novo · o primeiro programa de futsal feminino da BISA',
     title1: 'Girls',
     title2: 'Futsal',
     alt: 'Fútbol de las Niñas',
-    lead: 'Um jogo rápido e divertido, em quadra reduzida, feito para meninas. Toda sexta à noite em Ladson. A primeira aula é por nossa conta.',
+    lead: 'Um jogo rápido e divertido, em quadra reduzida, feito para meninas. Toda sexta à noite. A primeira aula é por nossa conta.',
     ctaFree: 'Primeira aula grátis',
     ctaSchedule: 'Ver dia e local',
     heroStickers: ['Não precisa de experiência', 'Bora jogar!', 'Novas amigas'],
@@ -115,20 +116,21 @@ export const GF_COPY: Record<'en' | 'pt' | 'es', Copy> = {
     startLabel: 'Começa',
     start: '4 de dezembro de 2026',
     whereLabel: 'Onde',
-    openMap: 'Abrir no Maps',
+    whereNote: 'Enviamos o endereço exato quando você reservar a vaga dela.',
+    getAddress: 'Peça o endereço por mensagem',
     finalBadge: 'Bora jogar!',
     finalTitle: 'Primeira aula grátis',
     finalText: 'Ligue ou mande mensagem para garantir a vaga dela. Não precisa de experiência, só tênis e um sorriso.',
     call: 'Ligar',
     text: 'Mensagem',
-    finalNote: 'Sextas · 18h30–19h30 · Sangaree Middle School, Ladson',
+    finalNote: 'Sextas · 18h30–19h30 · Metro Charleston, SC',
   },
   es: {
     badge: 'Nuevo · el primer programa de futsal femenino de BISA',
     title1: 'Girls',
     title2: 'Futsal',
     alt: 'Fútbol de las Niñas',
-    lead: 'Un juego rápido y divertido en cancha reducida, hecho para niñas. Todos los viernes por la noche en Ladson. La primera sesión es gratis.',
+    lead: 'Un juego rápido y divertido en cancha reducida, hecho para niñas. Todos los viernes por la noche. La primera sesión es gratis.',
     ctaFree: 'Primera sesión gratis',
     ctaSchedule: 'Ver día y lugar',
     heroStickers: ['No necesita experiencia', '¡A jugar!', 'Nuevas amigas'],
@@ -153,12 +155,13 @@ export const GF_COPY: Record<'en' | 'pt' | 'es', Copy> = {
     startLabel: 'Empieza',
     start: '4 de diciembre de 2026',
     whereLabel: 'Dónde',
-    openMap: 'Abrir en Maps',
+    whereNote: 'Enviamos la dirección exacta cuando reserve su lugar.',
+    getAddress: 'Pida la dirección por mensaje',
     finalBadge: '¡A jugar!',
     finalTitle: 'Primera sesión gratis',
     finalText: 'Llame o envíe un mensaje para reservar su lugar. No necesita experiencia, solo tenis y una sonrisa.',
     call: 'Llamar',
     text: 'Mensaje',
-    finalNote: 'Viernes · 6:30–7:30 PM · Sangaree Middle School, Ladson',
+    finalNote: 'Viernes · 6:30–7:30 PM · Metro Charleston, SC',
   },
 };

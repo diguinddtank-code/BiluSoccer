@@ -46,8 +46,8 @@ export default function ContactPage() {
                 <a href={`mailto:${BUSINESS.email}`} className="text-xl font-black text-bisa-white hover:text-bisa-gold transition-colors break-all">{BUSINESS.email}</a>
               </div>
               <div className="bg-bisa-navy p-8 border-t-4 border-bisa-gold rounded-lg">
-                <span className="block text-bisa-gold font-bold uppercase tracking-widest text-sm mb-3">Training Ground</span>
-                <a href={BUSINESS.venue.mapsUrl} target="_blank" rel="noopener noreferrer" className="text-xl font-black text-bisa-white hover:text-bisa-gold transition-colors">{BUSINESS.venue.name}<span className="block text-base font-medium text-bisa-white/70 mt-1">{fullAddress}</span></a>
+                <span className="block text-bisa-gold font-bold uppercase tracking-widest text-sm mb-3">Office</span>
+                <a href={BUSINESS.office.mapsUrl} target="_blank" rel="noopener noreferrer" className="text-xl font-black text-bisa-white hover:text-bisa-gold transition-colors">{fullAddress}</a>
               </div>
             </div>
           </motion.div>
