@@ -23,20 +23,20 @@ export const BUSINESS = {
   foundingLocation: 'Metro Charleston, SC',
   /** 501(c)(3) nonprofit (IRS ruling 2022). */
   taxId: '88-0635486',
-  /** Official training ground — the club's public location. */
-  venue: {
-    name: 'Sangaree Middle School',
-    streetAddress: '1050 Discovery Dr',
-    addressLocality: 'Ladson',
+  /**
+   * Office address — the only address published on the site.
+   * Training and game locations are never listed publicly; families get them after registering.
+   */
+  office: {
+    name: 'BISA Office',
+    streetAddress: '700 Nexton Square Dr',
+    addressLocality: 'Summerville',
     addressRegion: 'SC',
-    postalCode: '29456',
+    postalCode: '29486',
     addressCountry: 'US',
-    latitude: 33.0271,
-    longitude: -80.1076,
-    mapsUrl: 'https://maps.google.com/?q=1050+Discovery+Dr,+Ladson,+SC+29456',
+    mapsUrl: 'https://maps.google.com/?q=700+Nexton+Square+Dr,+Summerville,+SC+29486',
   },
   areaServed: [
-    { name: 'Ladson', wiki: 'https://en.wikipedia.org/wiki/Ladson,_South_Carolina' },
     { name: 'Summerville', wiki: 'https://en.wikipedia.org/wiki/Summerville,_South_Carolina' },
     { name: 'Goose Creek', wiki: 'https://en.wikipedia.org/wiki/Goose_Creek,_South_Carolina' },
     { name: 'North Charleston', wiki: 'https://en.wikipedia.org/wiki/North_Charleston,_South_Carolina' },
@@ -53,7 +53,7 @@ export const BUSINESS = {
     'https://playmetrics.com/signup?clubToken=TG9naW4tQ2x1Yi52MS05OTEtMTc4MTkwNTQwNXxvL1ZERU5WK3NXeVh6eWFNTFBtdUZIS2pOZUVWM0ZnTmlIdnhocTJHV2pvPQ==',
 } as const;
 
-export const fullAddress = `${BUSINESS.venue.streetAddress}, ${BUSINESS.venue.addressLocality}, ${BUSINESS.venue.addressRegion} ${BUSINESS.venue.postalCode}`;
+export const fullAddress = `${BUSINESS.office.streetAddress}, ${BUSINESS.office.addressLocality}, ${BUSINESS.office.addressRegion} ${BUSINESS.office.postalCode}`;
 
 export const absoluteUrl = (path = '/') => (path === '/' ? SITE_URL : `${SITE_URL}${path}`);
 
@@ -111,7 +111,7 @@ export const PROGRAMS: Program[] = [
     ages: 'All levels',
     ageRange: '4-18',
     summary:
-      'June & July soccer camps at Sangaree Middle School: two trainings per week and an intramural tournament, open to every skill level.',
+      'June & July soccer camps in Metro Charleston, SC: two trainings per week and an intramural tournament, open to every skill level.',
   },
 ];
 
@@ -141,7 +141,7 @@ export const ROUTES: RouteInfo[] = [
     title: 'BISA | Youth Soccer Academy in Charleston & Summerville, SC',
     label: 'Home',
     description:
-      'Youth soccer for boys and girls U4–U18 in Ladson, Summerville & Goose Creek, SC. Academy, Junior Academy, Elite, futsal and summer camps at BISA.',
+      'Youth soccer for boys and girls U4–U18 in Summerville, Goose Creek & Charleston, SC. Academy, Junior Academy, Elite, futsal and summer camps at BISA.',
     priority: 1,
     changeFrequency: 'weekly',
   },
@@ -159,7 +159,7 @@ export const ROUTES: RouteInfo[] = [
     title: 'Academy Development (U4–U14) Youth Soccer Program',
     label: 'Academy Development',
     description:
-      'BISA Academy Development: youth soccer training for boys and girls U4–U14 in Ladson, Summerville & Charleston, SC. Technical mastery, tactics and a clear pathway to Elite.',
+      'BISA Academy Development: youth soccer training for boys and girls U4–U14 in Summerville, Goose Creek & Charleston, SC. Technical mastery, tactics and a clear pathway to Elite.',
     priority: 0.9,
     changeFrequency: 'monthly',
   },
@@ -192,19 +192,19 @@ export const ROUTES: RouteInfo[] = [
   },
   {
     path: '/programs/summer-camps',
-    title: 'Summer Soccer Camps in Ladson & Summerville, SC',
+    title: 'Summer Soccer Camps in Summerville & Charleston, SC',
     label: 'Summer Camps',
     description:
-      'BISA summer soccer camps in June & July at Sangaree Middle School, Ladson, SC: two trainings a week and an intramural tournament for every skill level.',
+      'BISA summer soccer camps in June & July in Metro Charleston, SC: two trainings a week and an intramural tournament for every skill level.',
     priority: 0.9,
     changeFrequency: 'monthly',
   },
   {
     path: '/programs/girls-futsal',
-    title: 'Girls Futsal in Ladson, SC · First Session Free',
+    title: 'Girls Futsal in Metro Charleston, SC · First Session Free',
     label: 'Girls Futsal',
     description:
-      'Girls Futsal (Fútbol de las Niñas) at BISA: Fridays 6:30–7:30 PM at Sangaree Middle School, Ladson, SC, starting December 4, 2026. No experience needed, first session free.',
+      'Girls Futsal (Fútbol de las Niñas) at BISA: Fridays 6:30–7:30 PM in Metro Charleston, SC, starting December 4, 2026. No experience needed, first session free.',
     priority: 0.9,
     changeFrequency: 'monthly',
   },
@@ -257,7 +257,7 @@ export const ROUTES: RouteInfo[] = [
     path: '/contact',
     title: 'Contact BISA',
     label: 'Contact',
-    description: `Contact BISA youth soccer academy in Metro Charleston, SC. Call ${BUSINESS.phone} or email ${BUSINESS.email}. Training at Sangaree Middle School, Ladson, SC.`,
+    description: `Contact BISA youth soccer academy in Metro Charleston, SC. Call ${BUSINESS.phone} or email ${BUSINESS.email}. Office: ${fullAddress}.`,
     priority: 0.7,
     changeFrequency: 'yearly',
   },

@@ -94,9 +94,8 @@ export default function Footer() {
             <address className="not-italic space-y-4 text-bisa-white/70 font-medium text-sm">
               <div className="flex items-start">
                 <MapPin className="w-5 h-5 text-bisa-gold mr-3 shrink-0 mt-0.5" />
-                <a href={BUSINESS.venue.mapsUrl} target="_blank" rel="noopener noreferrer" className="hover:text-bisa-gold transition-colors">
+                <a href={BUSINESS.office.mapsUrl} target="_blank" rel="noopener noreferrer" className="hover:text-bisa-gold transition-colors">
                   <span className="block text-bisa-white font-bold mb-1">{BUSINESS.fullName}</span>
-                  <span className="block">{BUSINESS.venue.name}</span>
                   {fullAddress}
                 </a>
               </div>
@@ -123,7 +122,7 @@ export default function Footer() {
             © {new Date().getFullYear()} {BUSINESS.fullName}. All Rights Reserved.
           </p>
           <p className="text-bisa-white/50 text-xs font-medium uppercase tracking-wider text-center md:text-right">
-            Youth soccer in Ladson, Summerville, Goose Creek &amp; Charleston, SC
+            Youth soccer in Summerville, Goose Creek &amp; Charleston, SC
           </p>
         </div>
       </div>
